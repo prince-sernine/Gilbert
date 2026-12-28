@@ -1,0 +1,23 @@
+{
+  "name": "@prince-sernine/gilbert",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Gilbert tool installer. Start with grill-me, a design interview for Codex.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "gilbert": "bin/gilbert.mjs"
+  },
+  "files": [
+    "bin/",
+    "docs/gilbert.gif",
+    "lib/",
+    "skills/grill-me/"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
